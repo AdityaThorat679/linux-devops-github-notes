@@ -1,0 +1,9 @@
+# Temporary and generated files
+*.tmp
+*.swp
+.DS_Store
+
+# Do not commit secrets, credentials, private keys, or production data.
+.env
+*.pem
+*.key

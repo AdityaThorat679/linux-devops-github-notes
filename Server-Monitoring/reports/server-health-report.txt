@@ -1,0 +1,33 @@
+================================
+PRODUCTION SERVER HEALTH REPORT
+================================
+Date:
+Thu Dec  3 14:54:14 UTC 2026
+Hostname:
+DESKTOP-07SMSUU
+Current User:
+adityathorat679
+Server Uptime:
+ 14:54:14 up 31 min,  1 user,  load average: 0.08, 0.02, 0.01
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         931G  680G  251G  74% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.6G  954G   1% /
+none            3.7G   80K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  2.7M  3.7G   1% /init
+none            3.7G  548K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G  100K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  100K  3.7G   1% /mnt/wslg/doc
+C:\             931G  680G  251G  74% /mnt/c
+tmpfs           752M   20K  752M   1% /run/user/1000
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.3Gi       598Mi       6.6Gi       3.5Mi       338Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+Running Processes:
+45
